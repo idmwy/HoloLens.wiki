@@ -1,4 +1,4 @@
-First, make sure you enable Device Portal on HoloLens, please use the following step to check:
+First, make sure you enable Device Portal on HoloLens, please use the following steps to check or enable:
 
 1. Power on your HoloLens and put on the device.
 2. Perform the bloom gesture to launch the main menu.
@@ -8,5 +8,4 @@ First, make sure you enable Device Portal on HoloLens, please use the following 
 6. Enable Developer Mode.
 7. Scroll down and enable Device Portal.
 
-To access the Windows Device Portal you have setup an username and password in the past. But like any other username/password combination it is sometimes forgotten. That happens for me a lot a customers having their own HoloLens devices.
-To access the Windows Device Portal you have setup an username and password in the past. But like any other username/password combination it is sometimes forgotten. That happens for me a lot a customers having their own HoloLens devices.
+To access the Windows Device Portal you have setup an username and password in the past. But for some reasons username/password combination sometimes be forgotten or you do not own the device. There is an easy trick to reset the password of the Windows Device Portal. using usb cable to connect the HoloLens device to your computer. Access Windows Device Portal through http://127.0.0.1:10080.
