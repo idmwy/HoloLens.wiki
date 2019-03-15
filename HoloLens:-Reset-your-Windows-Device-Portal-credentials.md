@@ -19,3 +19,7 @@ A popup is shown requesting an username and password. Leave both blank and press
 Press the “Request pin” button that allows to do a credentials reset of the Windows Device Portal.
 
 ![](https://github.com/idmwy/HoloLens/blob/master/3.png)
+
+Enter the pin which is displayed inside the HoloLens device and enter a new username and new password. The old credentials are replaced after you have paired the HoloLens device again.
+
+Happy accessing HoloLens device again!
