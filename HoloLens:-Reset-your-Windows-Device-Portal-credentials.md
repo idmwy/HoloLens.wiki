@@ -12,7 +12,7 @@ To access the Windows Device Portal you have setup an username and password in t
 
 ![](https://github.com/idmwy/HoloLens/blob/master/Images/passwordusernamereset-1.png)
 
-A popup is shown requesting an username and password. Leave both blank and press the "Sign In" button for 4 times. Then the system will return the following page:
+A popup is shown requesting an username and password. Leave both blank and press the "OK" button for 4 times. Then the system will return the following page:
 
 ![](https://github.com/idmwy/HoloLens/blob/master/Images/passwordusernamereset.png)
 
