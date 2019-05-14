@@ -16,7 +16,7 @@ It should look like this :
       <Directory "${INSTALL_DIR}/www/">
         Options +Indexes +Includes +FollowSymLinks +MultiViews
         AllowOverride All
-        Require **local**
+        Require local
       </Directory>
     </VirtualHost>
 
@@ -31,8 +31,8 @@ Amend it to
       <Directory "${INSTALL_DIR}/www/">
         Options +Indexes +Includes +FollowSymLinks +MultiViews
         AllowOverride All
-        Require **all granted**
+        Require all granted
       </Directory>
     </VirtualHost>
 
-**Don't forget to restart All Services of Wamp or Apache after making this change**
+**Don't forget to restart All Services of WAMP or Apache after making this change**
