@@ -6,8 +6,9 @@ Using the menus, edit the httpd-vhosts.conf file.
 ![](https://github.com/idmwy/HoloLens/blob/master/Images/Capture.PNG)
 
 It should look like this :
-  # Virtual Hosts
-  #
+
+
+
   <VirtualHost *:80>
     ServerName localhost
     ServerAlias localhost
