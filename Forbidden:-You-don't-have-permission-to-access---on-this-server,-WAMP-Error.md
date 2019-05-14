@@ -7,6 +7,7 @@ Using the menus, edit the httpd-vhosts.conf file.
 
 It should look like this :
 
+    # Virtual Hosts
     #
     <VirtualHost *:80>
       ServerName localhost
