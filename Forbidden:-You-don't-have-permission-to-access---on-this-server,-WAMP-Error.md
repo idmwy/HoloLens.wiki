@@ -6,18 +6,18 @@ Using the menus, edit the httpd-vhosts.conf file.
 ![](https://github.com/idmwy/HoloLens/blob/master/Images/Capture.PNG)
 
 It should look like this :
-# Virtual Hosts
-#
-<VirtualHost *:80>
-  ServerName localhost
-  ServerAlias localhost
-  DocumentRoot "${INSTALL_DIR}/www"
-  <Directory "${INSTALL_DIR}/www/">
-    Options +Indexes +Includes +FollowSymLinks +MultiViews
-    AllowOverride All
-    Require local
-  </Directory>
-</VirtualHost>
+  # Virtual Hosts
+  #
+  <VirtualHost *:80>
+    ServerName localhost
+    ServerAlias localhost
+    DocumentRoot "${INSTALL_DIR}/www"
+    <Directory "${INSTALL_DIR}/www/">
+      Options +Indexes +Includes +FollowSymLinks +MultiViews
+      AllowOverride All
+      Require local
+    </Directory>
+  </VirtualHost>
 
 Amend it to
 
