@@ -7,7 +7,7 @@ Using the menus, edit the httpd-vhosts.conf file.
 
 It should look like this :
 
-        <VirtualHost *:80>
+    <VirtualHost *:80>
     ServerName localhost
     ServerAlias localhost
     DocumentRoot "${INSTALL_DIR}/www"
