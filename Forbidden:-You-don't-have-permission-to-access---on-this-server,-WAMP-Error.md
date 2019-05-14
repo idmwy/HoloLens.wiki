@@ -22,17 +22,17 @@ It should look like this :
 
 Amend it to
 
-# Virtual Hosts
-#
-<VirtualHost *:80>
-  ServerName localhost
-  ServerAlias localhost
-  DocumentRoot "${INSTALL_DIR}/www"
-  <Directory "${INSTALL_DIR}/www/">
-    Options +Indexes +Includes +FollowSymLinks +MultiViews
-    AllowOverride All
-    Require all granted
-  </Directory>
-</VirtualHost>
+    # Virtual Hosts
+    #
+    <VirtualHost *:80>
+      ServerName localhost
+      ServerAlias localhost
+      DocumentRoot "${INSTALL_DIR}/www"
+      <Directory "${INSTALL_DIR}/www/">
+        Options +Indexes +Includes +FollowSymLinks +MultiViews
+        AllowOverride All
+        Require all granted
+      </Directory>
+    </VirtualHost>
 
 Dont forget to restart All Services of Wamp or Apache after making this change
