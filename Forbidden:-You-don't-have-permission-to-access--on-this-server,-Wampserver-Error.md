@@ -37,3 +37,5 @@ Amend it to (local -> all granted)
     </VirtualHost>
 
 **Don't forget to restart All Services of WAMP or Apache after making this change**
+
+You may access the server from any machines now.
