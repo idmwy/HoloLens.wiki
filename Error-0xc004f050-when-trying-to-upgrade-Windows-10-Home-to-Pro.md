@@ -19,11 +19,10 @@ If you want to use HoloLens Emulator, you need to upgrade from Windows 10 Home t
 
 ### Error 0xc004f050 when trying to upgrade to Windows 10 Pro
 If the key is genuine and is correct, when you enter the Windows 10 product key, you get this error (0xc004f050). To fix this issue:
-1. Disconnect from the Internet
-2. Enter the Windows 10 Pro upgrade key:**VK7JG-NPHTM-C97JM-9MPGT-3V66T**
+1. Disconnect from the Internet.
+2. Enter the Windows 10 Pro upgrade key:**VK7JG-NPHTM-C97JM-9MPGT-3V66T**.
 3. Let the upgrade finish. The computer will restart.(If it hangs at 100%, wait 5 minutes and manually restart the computer.)
 4. After the restart, connect the Internet. To simply active Windows by enter the original Windows 10 pro product key.
-Click **Start** > **Settings** > **Update & security** > **Activation** > Change the product key then enter the new product key then click **Next** to Activate
-.
+Click **Start** > **Settings** > **Update & security** > **Activation** > Change the product key then enter the new product key then click **Next** to Activate.
 
 
