@@ -1,4 +1,4 @@
-If you want to use HoloLens simulator, you need to upgrade from Windows 10 Home to Pro. There are two methods to do: One is to do a fresh install of Pro, while the other is to install Pro on top of Windows 10 Home. We'll focus on this second method here because the computer likely came installed with Home.
+If you want to use HoloLens Emulator, you need to upgrade from Windows 10 Home to Pro. There are two methods to do: One is to do a fresh install of Pro, while the other is to install Pro on top of Windows 10 Home. We'll focus on this second method here because the computer likely came installed with Home.
 
 
 ### Upgrade Windows 10 Home to Pro via the Windows Store
